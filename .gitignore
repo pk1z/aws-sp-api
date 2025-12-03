@@ -1,0 +1,8 @@
+.idea
+vendor/
+composer.lock
+.php-cs-fixer.cache
+phpstan.neon
+phpstan-baseline.neon
+phpstan
+php-cs-fixer

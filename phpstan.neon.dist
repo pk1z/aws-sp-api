@@ -1,0 +1,14 @@
+includes:
+
+parameters:
+  phpVersion: 80400
+  level: max
+  paths:
+    - src
+    - examples
+    - tests
+  bootstrapFiles:
+    - bootstrap.php
+  treatPhpDocTypesAsCertain: false
+  reportUnmatchedIgnoredErrors: true
+
